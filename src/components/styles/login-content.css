@@ -1,0 +1,108 @@
+.login-page {
+	position: fixed;
+	top: 0px;
+	left: 0px;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+	background-color: #fff;
+	z-index: 1000;
+}
+
+.books {
+	width: 150px;
+	height: 150px;
+	margin-top: 50px;
+}
+
+.bunny_logo {
+	width: 30px;
+	height: 30px;
+}
+
+.name-wallet {
+	width: 350px;
+	height: fit-content;
+	color: #000;
+	font-size: 30px;
+	font-family: "jbmn-bold";
+	display: flex;
+	justify-content: center;
+	flex-direction: row;
+	white-space: nowrap;
+}
+
+.slogan {
+	width: 350px;
+	height: fit-content;
+	color: #000;
+	font-size: 12px;
+	display: flex;
+	justify-content: center;
+	flex-direction: row;
+	white-space: nowrap;
+	margin-bottom: 20px;
+}
+
+.password-input {
+	width: 300px;
+	height: 50px;
+	color: #fff;
+	background-color: #000;
+	font-size: 16px;
+	border-radius: 20px;
+	text-align: center;
+	margin-bottom: 20px;
+}
+
+.unlock-button {
+	width: 300px;
+	height: 50px;
+	color: #fff;
+	background-color: #000;
+	font-size: 16px;
+	border-radius: 20px;
+	cursor: pointer;
+}
+
+.password-new {
+	width: 300px;
+	height: 50px;
+	color: #fff;
+	background-color: #000;
+	font-size: 16px;
+	border-radius: 20px;
+	text-align: center;
+}
+
+.password-confirm {
+	width: 300px;
+	height: 50px;
+	color: #fff;
+	background-color: #000;
+	font-size: 16px;
+	border-radius: 20px;
+	text-align: center;
+}
+
+.password-not-match {
+	height: 12px;
+	font-size: 12px;
+	text-align: center;
+	color: red;
+	background-color: transparent;
+	opacity: 0;
+}
+
+.create-account-button {
+	width: 300px;
+	height: 50px;
+	color: #fff;
+	background-color: linear-gradient(to right, #86efac, #15803d);
+	font-size: 16px;
+	border-radius: 10px;
+	cursor: pointer;
+}
